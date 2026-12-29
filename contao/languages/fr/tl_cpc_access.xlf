@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_cpc_access.php" source-language="en" target-language="fr">
+    <body>
+      <trans-unit id="tl_cpc_access.title_legend">
+        <source>Access</source>
+        <target>Accès</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.duration_legend">
+        <source>Duration</source>
+        <target>Durée</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.title.0">
+        <source>Title</source>
+        <target>Titre</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.title.1">
+        <source>Name shown in the back end and in the ##cpc_accesses## token.</source>
+        <target>Nom affiché dans le back-office et dans le jeton ##cpc_accesses##.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.alias.0">
+        <source>Alias</source>
+        <target>Alias</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.alias.1">
+        <source>Unique identifier of the access.</source>
+        <target>Identifiant unique de l'accès.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.duration.0">
+        <source>Duration (days)</source>
+        <target>Durée (jours)</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_access.duration.1">
+        <source>How long the access stays open once granted.</source>
+        <target>Durée pendant laquelle l'accès reste ouvert une fois accordé.</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

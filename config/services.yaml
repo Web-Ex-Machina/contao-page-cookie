@@ -1,0 +1,22 @@
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+
+    ContaoPageCookieBundle\:
+        resource: ../src/
+        exclude:
+            - ../src/ContaoManager/
+            - ../src/Model/
+            - ../src/ContaoPageCookieBundle.php
+            - ../src/EventListener/NotificationCenterListener.php
+
+    ContaoPageCookieBundle\Access\AccessCookie:
+        arguments:
+            $secret: '%kernel.secret%'
+            $name: '%contao_page_cookie.cookie_name%'
+
+    ContaoPageCookieBundle\Controller\:
+        resource: ../src/Controller/
+        public: true
+        tags: [controller.service_arguments]

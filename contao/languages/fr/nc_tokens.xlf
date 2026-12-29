@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/nc_tokens.php" source-language="en" target-language="fr">
+    <body>
+      <trans-unit id="nc_tokens.cpc.cpc_link">
+        <source>Access link (first "e-mail link" trigger of the form)</source>
+        <target>Lien d'accès (premier déclencheur « lien e-mail » du formulaire)</target>
+      </trans-unit>
+      <trans-unit id="nc_tokens.cpc.cpc_link_*">
+        <source>Access link of the trigger with this alias</source>
+        <target>Lien d'accès du déclencheur ayant cet alias</target>
+      </trans-unit>
+      <trans-unit id="nc_tokens.cpc.cpc_accesses">
+        <source>Accesses opened by the submission</source>
+        <target>Accès ouverts par l'envoi</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

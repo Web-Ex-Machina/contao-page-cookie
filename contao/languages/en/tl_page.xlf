@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_page.php" source-language="en">
+    <body>
+      <trans-unit id="tl_page.cpc_protected.0">
+        <source>Require an access</source>
+      </trans-unit>
+      <trans-unit id="tl_page.cpc_protected.1">
+        <source>Only visitors holding one of the accesses can see this page and its subpages. This is a marketing gate, not a login.</source>
+      </trans-unit>
+      <trans-unit id="tl_page.cpc_accesses.0">
+        <source>Accesses</source>
+      </trans-unit>
+      <trans-unit id="tl_page.cpc_accesses.1">
+        <source>Any of these accesses opens the page.</source>
+      </trans-unit>
+      <trans-unit id="tl_page.cpc_redirect.0">
+        <source>Redirect page</source>
+      </trans-unit>
+      <trans-unit id="tl_page.cpc_redirect.1">
+        <source>Where visitors without access are sent (e.g. the page with the form). Leave empty to show the 403 page.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

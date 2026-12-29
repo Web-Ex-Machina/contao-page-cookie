@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/explain.php" source-language="en">
+    <body>
+      <trans-unit id="XPL.cpc_trigger_types.0.0">
+        <source>Link or button click</source>
+      </trans-unit>
+      <trans-unit id="XPL.cpc_trigger_types.0.1">
+        <source>Use the {{cpc_url::alias}} insert tag as the URL of any link or button. A click opens the accesses, then sends the visitor back to the protected page, or to the redirect page.</source>
+      </trans-unit>
+      <trans-unit id="XPL.cpc_trigger_types.1.0">
+        <source>Form submission</source>
+      </trans-unit>
+      <trans-unit id="XPL.cpc_trigger_types.1.1">
+        <source>Sending the form opens the accesses right away. If the visitor came from a protected page, they are sent back to it.</source>
+      </trans-unit>
+      <trans-unit id="XPL.cpc_trigger_types.2.0">
+        <source>Link sent by e-mail</source>
+      </trans-unit>
+      <trans-unit id="XPL.cpc_trigger_types.2.1">
+        <source>Sending the form creates a personal link. Put ##cpc_link## in the form notification (Notification Center): the accesses open when the link is clicked.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
