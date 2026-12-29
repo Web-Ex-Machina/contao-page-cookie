@@ -1,44 +1,64 @@
 {
     "name": "webexmachina/contao-page-cookie",
-    "description": "Contao Page Cookie bundle for Contao Open Source CMS",
+    "description": "Marketing gate for Contao: named accesses opened by triggers (link click, form submission, e-mail link) and stored in a signed cookie",
     "type": "contao-bundle",
     "license": "LGPL-3.0-or-later",
-    "website" : "https://www.webexmachina.fr/",
+    "homepage": "https://www.webexmachina.fr/",
     "authors": [
         {
             "name": "Web ex Machina",
             "homepage": "https://www.webexmachina.fr",
-            "role":"Developer"
+            "role": "Developer"
         }
     ],
-    "support":{
-        "issues":"https://github.com/webexmachina/contao-page-cookie/issues",
-        "source":"https://github.com/webexmachina/contao-page-cookie"
+    "support": {
+        "issues": "https://github.com/Web-Ex-Machina/contao-page-cookie/issues",
+        "source": "https://github.com/Web-Ex-Machina/contao-page-cookie"
     },
     "require": {
-        "php": ">=7.4 || >=8.1",
-        "contao/core-bundle": "4.13.x || 5.3.x",
+        "php": "^8.3",
+        "contao/core-bundle": "^5.7",
         "contao/manager-plugin": "^2.0",
-        "terminal42/notification_center": "^1.6"
-    },
-    "autoload":{
-        "psr-4": {
-            "ContaoPageCookieBundle\\": "src/"
-        },
-        "classmap": [
-            "src/Resources/contao/"
-        ],
-        "exclude-from-classmap": [
-            "src/Resources/contao/config/",
-            "src/Resources/contao/dca/",
-            "src/Resources/contao/languages/",
-            "src/Resources/contao/templates/"
-        ]
+        "doctrine/dbal": "^3.6 || ^4.0",
+        "symfony/config": "^7.4",
+        "symfony/dependency-injection": "^7.4",
+        "symfony/http-foundation": "^7.4",
+        "symfony/http-kernel": "^7.4",
+        "symfony/routing": "^7.4"
     },
     "require-dev": {
-        "rector/rector": "^1.0"
+        "phpunit/phpunit": "^11.5",
+        "rector/rector": "^2.0",
+        "terminal42/notification_center": "^2.7"
     },
-    "extra":{
+    "suggest": {
+        "terminal42/notification_center": "Adds ##cpc_*## tokens (access link, granted accesses) to form notifications"
+    },
+    "conflict": {
+        "terminal42/notification_center": "<2.7"
+    },
+    "autoload": {
+        "psr-4": {
+            "ContaoPageCookieBundle\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "ContaoPageCookieBundle\\Tests\\": "tests/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "contao-components/installer": false,
+            "contao/manager-plugin": false,
+            "php-http/discovery": false
+        }
+    },
+    "extra": {
         "contao-manager-plugin": "ContaoPageCookieBundle\\ContaoManager\\Plugin"
+    },
+    "scripts": {
+        "test": "phpunit",
+        "rector": "rector process --dry-run"
     }
 }

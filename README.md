@@ -1,33 +1,67 @@
 # Contao Page Cookie
-This bundle adds a page protection by cookie to Contao Open Source CMS. It means a page cannot been reached until the device does not have a specific cookie. This bundle also provides the ability to generate that cookie, using Contao Forms. 
+
+Marketing gate for Contao 5.7: a visitor must do something (click a link, send a form, click a link received by e-mail) before seeing a page, an article or a content element.
+
+It is **not** an authentication system. Use Contao members for real private content.
+
+## How it works
+
+- **Accesses** (*Content › Accesses*): named accesses with a duration in days, e.g. "White paper – 30 days".
+- **Triggers** (*Content › Access triggers*): what opens one or more accesses.
+  - **Link or button click**: use `{{cpc_url::<trigger alias>}}` as the URL of any link or button.
+  - **Form submission**: sending the chosen form opens the accesses right away.
+  - **E-mail link**: sending the form creates a personal link (valid for N days). Put `##cpc_link##` in the form notification; the accesses open when the link is clicked. Requires [Notification Center](https://github.com/terminal42/contao-notification_center) 2.
+- **Protection**: in the *Access protection* section of a page (applies to its subpages too), an article or a content element, tick *Require an access* and choose the accesses. Any of them opens the item.
+  - Pages: visitors without access are redirected to the *redirect page* (e.g. the page with the form) or get the 403 error page.
+  - After a form or a link click, the visitor is sent back to the page they wanted (`cpc_return` parameter).
+- **Hide the form once granted**: option of form and e-mail link triggers.
+
+The accesses are stored in one cookie (`cpc_access` by default), signed with the application secret: visitors cannot forge or extend it. Responses that depend on it are marked private, so proxies and the Contao HTTP cache do not share them. Back-end users in front-end preview see everything.
 
 ## Install
-Use composer to install this bundle: `composer require webexmachina/contao-page-cookie`
 
-Or simpler: use the Contao Manager.
+```bash
+composer require webexmachina/contao-page-cookie
+```
 
-## Bundle configuration
-1. Create the usual structure of forms and pages inside Contao
-2. Inside the form, check the "Generate a cookie" checkbox
-3. Fill values as needed. Note that there is two options, a cookie can be generated directly when the form is submitted or when the GET token is catched in the URL.
-4. Check the box for the page you want to protected and indicate the cookie name you put inside the form.
-5. That's it! The page is now protected by a cookie.
+Then update the database (`vendor/bin/contao-console contao:migrate`).
 
-## Notification Center
-This bundle extends a little bit the tokens from Notification Center `core_form` notification. You can use the following tokens:
-* `cpcCookie_name` - The cookie name
-* `cpcCookie_value` - The cookie value
-* `cpcCookie_duration` - The cookie duration
-* `cpcCookie_token` - The cookie token
+## Configuration
 
-With the cookie token, you just have to add it as an URL argument, like `{{link_url::x}}?cpc_cookieToken=##cpcCookie_token##`. Since the cookie detection is on the `initializeSystem` hook, every page can validate the cookie. So you can redirect directly to the page you want to protect.
+```yaml
+# config/config.yaml
+contao_page_cookie:
+    cookie_name: cpc_access
+```
+
+If your HTTP cache uses `COOKIE_ALLOW_LIST`, add the cookie name to it.
+
+## Notification Center tokens (form notifications)
+
+| Token | Content |
+|---|---|
+| `##cpc_link##` | Link of the first *e-mail link* trigger of the form |
+| `##cpc_link_<alias>##` | Link of the *e-mail link* trigger with this alias |
+| `##cpc_accesses##` | Titles of the accesses opened by the submission |
+
+## Upgrade from 1.x
+
+Version 2 needs Contao 5.7 and PHP 8.3. `contao:migrate` converts the old settings:
+
+- each cookie name becomes an access (duration rounded up to days);
+- each form with *Generate a cookie* becomes a trigger (*when form is submitted* → form trigger, *when protected page is reached* → e-mail link trigger);
+- protected pages get the matching access.
+
+Then check your notifications: the old `##cpcCookie_*##` tokens and `?cpc_cookieToken=` links are gone, use `##cpc_link##`. Cookies set by 1.x are not read anymore, visitors have to trigger the access again. The old `tl_form_cookie` table and columns are dropped when you run the database update with deletions.
+
+## Development
+
+```bash
+composer install
+composer test
+composer rector
+```
 
 ## Useful links
-You can consult the [Changelog](CHANGELOG.md) here or submit issues in the [Github section](https://github.com/Web-Ex-Machina/contao-page-cookie/issues).
 
-## Possible enhancements
-* Use php session instead of database query to retrieve last form cookie generated (and pass the token to use as cookie value)
-* Add a cronjob to remove FormCookie entries (because either they have been already generated or they are not valid anymore)
-* Apply cookie protection behavior to every protected element, and not only pages
-* Add English translations
-* Allow settings to use dynamic vars from the data sent through the form
+[Changelog](CHANGELOG.md) · [Issues](https://github.com/Web-Ex-Machina/contao-page-cookie/issues)

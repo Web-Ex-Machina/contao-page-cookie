@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_cpc_trigger.php" source-language="en" target-language="fr">
+    <body>
+      <trans-unit id="tl_cpc_trigger.title_legend">
+        <source>Trigger</source>
+        <target>Déclencheur</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.access_legend">
+        <source>Accesses</source>
+        <target>Accès</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form_legend">
+        <source>Form</source>
+        <target>Formulaire</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.redirect_legend">
+        <source>Redirect</source>
+        <target>Redirection</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.publish_legend">
+        <source>Publish</source>
+        <target>Publication</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.title.0">
+        <source>Title</source>
+        <target>Titre</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.title.1">
+        <source>Name of the trigger.</source>
+        <target>Nom du déclencheur.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.alias.0">
+        <source>Alias</source>
+        <target>Alias</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.alias.1">
+        <source>Used in {{cpc_url::alias}} and in the ##cpc_link_alias## token.</source>
+        <target>Utilisé dans {{cpc_url::alias}} et dans le jeton ##cpc_link_alias##.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.type.0">
+        <source>Type</source>
+        <target>Type</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.type.1">
+        <source>What opens the accesses.</source>
+        <target>Ce qui ouvre les accès.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.accesses.0">
+        <source>Accesses</source>
+        <target>Accès</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.accesses.1">
+        <source>Accesses opened by this trigger.</source>
+        <target>Accès ouverts par ce déclencheur.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form.0">
+        <source>Form</source>
+        <target>Formulaire</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form.1">
+        <source>Form whose submission runs the trigger.</source>
+        <target>Formulaire dont l'envoi lance le déclencheur.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.hideForm.0">
+        <source>Hide the form once granted</source>
+        <target>Masquer le formulaire une fois l'accès obtenu</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.hideForm.1">
+        <source>Do not show the form to visitors who already have all the accesses.</source>
+        <target>Ne plus afficher le formulaire aux visiteurs qui ont déjà tous les accès.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.tokenLifetime.0">
+        <source>Link validity (days)</source>
+        <target>Validité du lien (jours)</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.tokenLifetime.1">
+        <source>How long the e-mail link can be used.</source>
+        <target>Durée pendant laquelle le lien de l'e-mail fonctionne.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.jumpTo.0">
+        <source>Redirect page</source>
+        <target>Page de redirection</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.jumpTo.1">
+        <source>Page shown after the click when the visitor does not come from a protected page.</source>
+        <target>Page affichée après le clic si le visiteur ne vient pas d'une page protégée.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.published.0">
+        <source>Active</source>
+        <target>Actif</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.published.1">
+        <source>Only active triggers open accesses.</source>
+        <target>Seuls les déclencheurs actifs ouvrent des accès.</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.link">
+        <source>Link or button click</source>
+        <target>Clic sur un lien ou un bouton</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.form">
+        <source>Form submission</source>
+        <target>Envoi d'un formulaire</target>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.email_link">
+        <source>Link sent by e-mail after a form submission</source>
+        <target>Lien envoyé par e-mail après l'envoi d'un formulaire</target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

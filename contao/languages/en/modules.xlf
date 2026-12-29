@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/modules.php" source-language="en">
+    <body>
+      <trans-unit id="MOD.cpc_access.0">
+        <source>Accesses</source>
+      </trans-unit>
+      <trans-unit id="MOD.cpc_access.1">
+        <source>Named accesses with a duration, required by protected pages and elements.</source>
+      </trans-unit>
+      <trans-unit id="MOD.cpc_trigger.0">
+        <source>Access triggers</source>
+      </trans-unit>
+      <trans-unit id="MOD.cpc_trigger.1">
+        <source>Link clicks, form submissions and e-mail links that open accesses.</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

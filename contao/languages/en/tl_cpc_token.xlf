@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_cpc_token.php" source-language="en">
+    <body>
+      <trans-unit id="tl_cpc_token.createdAt.0">
+        <source>Created</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_token.expiresAt.0">
+        <source>Expires</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_token.usedAt.0">
+        <source>First used</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_token.returnUrl.0">
+        <source>Return URL</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff version="1.1">
+  <file datatype="php" original="contao/languages/en/tl_cpc_trigger.php" source-language="en">
+    <body>
+      <trans-unit id="tl_cpc_trigger.title_legend">
+        <source>Trigger</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.access_legend">
+        <source>Accesses</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form_legend">
+        <source>Form</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.redirect_legend">
+        <source>Redirect</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.publish_legend">
+        <source>Publish</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.title.0">
+        <source>Title</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.title.1">
+        <source>Name of the trigger.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.alias.0">
+        <source>Alias</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.alias.1">
+        <source>Used in {{cpc_url::alias}} and in the ##cpc_link_alias## token.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.type.0">
+        <source>Type</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.type.1">
+        <source>What opens the accesses.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.accesses.0">
+        <source>Accesses</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.accesses.1">
+        <source>Accesses opened by this trigger.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form.0">
+        <source>Form</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.form.1">
+        <source>Form whose submission runs the trigger.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.hideForm.0">
+        <source>Hide the form once granted</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.hideForm.1">
+        <source>Do not show the form to visitors who already have all the accesses.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.tokenLifetime.0">
+        <source>Link validity (days)</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.tokenLifetime.1">
+        <source>How long the e-mail link can be used.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.jumpTo.0">
+        <source>Redirect page</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.jumpTo.1">
+        <source>Page shown after the click when the visitor does not come from a protected page.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.published.0">
+        <source>Active</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.published.1">
+        <source>Only active triggers open accesses.</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.link">
+        <source>Link or button click</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.form">
+        <source>Form submission</source>
+      </trans-unit>
+      <trans-unit id="tl_cpc_trigger.types.email_link">
+        <source>Link sent by e-mail after a form submission</source>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>
