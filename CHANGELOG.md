@@ -1,7 +1,7 @@
 # CHANGELOG
 Main changes and versions about Contao Page Cookie. Note that this bundle is quite new so it can lack some features. Feel free to suggest them in the issues section.
 
-## 2.0.0 - unreleased
+## 2.0.0 - 2026-12-29
 Rewrite for Contao 5.7 / PHP 8.3.
 * Named accesses with a duration; a trigger opens one or more accesses
 * Triggers: link or button click (`{{cpc_url::alias}}`), form submission, link sent by e-mail
